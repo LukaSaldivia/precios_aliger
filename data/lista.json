@@ -1,5 +1,5 @@
 {
-    "FECHA": "09-12-2026",
+    "FECHA": "15-12-2026",
     "Peipo": {
         "1": {
             "nombre_articulo": "PAPA COMUN X 450",
@@ -176,7 +176,7 @@
         "3": {
             "nombre_articulo": "CRUDO EMEZETA",
             "precio": 29230.6839,
-            "modificado": false,
+            "modificado": true,
             "factor": "6",
             "unidad_kilo": "K",
             "peso_promedio": 3.4
@@ -184,7 +184,7 @@
         "4": {
             "nombre_articulo": "JAMON NATIVO EMEZETA",
             "precio": 12113.8666,
-            "modificado": false,
+            "modificado": true,
             "factor": "3",
             "unidad_kilo": "K",
             "peso_promedio": 5.5
@@ -332,6 +332,14 @@
             "factor": "8",
             "unidad_kilo": "K",
             "peso_promedio": 2.1
+        },
+        "404": {
+            "nombre_articulo": "MILAN 1/2 MZ",
+            "precio": 12321.5389,
+            "modificado": true,
+            "factor": "12",
+            "unidad_kilo": "K",
+            "peso_promedio": 1.8
         },
         "417": {
             "nombre_articulo": "BONDIOLA AL VACIO 1/2 MZ",
@@ -668,7 +676,7 @@
         "32": {
             "nombre_articulo": "MORTADELA BOCHA CALCHAQUI",
             "precio": 9957.5982,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 5.7
@@ -676,7 +684,7 @@
         "33": {
             "nombre_articulo": "MORTADELA CAÑON CALCHAQUI",
             "precio": 8699.7185,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 3.5
@@ -684,7 +692,7 @@
         "34": {
             "nombre_articulo": "BONDIOLA CALCHAQUI",
             "precio": 28761.3975,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.5
@@ -692,7 +700,7 @@
         "35": {
             "nombre_articulo": "PANCETA AHUMADA CALCHAQUI",
             "precio": 22396.5555,
-            "modificado": true,
+            "modificado": false,
             "factor": "6",
             "unidad_kilo": "K",
             "peso_promedio": 1.4
@@ -700,7 +708,7 @@
         "36": {
             "nombre_articulo": "MORTADELA GIG. CALCHAQUI",
             "precio": 11549.4137,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 25.0
@@ -708,7 +716,7 @@
         "38": {
             "nombre_articulo": "MORTADELA C/PIST CALCHAQUI",
             "precio": 14604.857299999998,
-            "modificado": true,
+            "modificado": false,
             "factor": "2",
             "unidad_kilo": "K",
             "peso_promedio": 5.0
@@ -716,23 +724,15 @@
         "139": {
             "nombre_articulo": "LEBER CALCHAQUI",
             "precio": 1374.1970000000001,
-            "modificado": true,
+            "modificado": false,
             "factor": "25",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
         },
-        "210": {
-            "nombre_articulo": "SALCHICHON PRIMAVERA 42",
-            "precio": 9821.2312,
-            "modificado": false,
-            "factor": "1",
-            "unidad_kilo": "K",
-            "peso_promedio": 3.0
-        },
         "385": {
             "nombre_articulo": "MORTADELA PICCOLA CALCHAQUI",
             "precio": 2328.403,
-            "modificado": true,
+            "modificado": false,
             "factor": "30",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -758,7 +758,7 @@
         "37": {
             "nombre_articulo": "JAMON COCIDO BOCATTI",
             "precio": 22670.596299999997,
-            "modificado": true,
+            "modificado": false,
             "factor": "2",
             "unidad_kilo": "K",
             "peso_promedio": 6.5
@@ -1003,8 +1003,8 @@
     "Paladini": {
         "45": {
             "nombre_articulo": "MORTADELA X4.5KG PALADINI",
-            "precio": 10682.9448,
-            "modificado": false,
+            "precio": 10703.7568,
+            "modificado": true,
             "factor": "3",
             "unidad_kilo": "K",
             "peso_promedio": 3.2
@@ -1019,16 +1019,24 @@
         },
         "51": {
             "nombre_articulo": "MORTADELA X 2.5KG PALADINI",
-            "precio": 11014.351700000001,
-            "modificado": false,
+            "precio": 11035.490399999999,
+            "modificado": true,
             "factor": "3",
             "unidad_kilo": "K",
             "peso_promedio": 2.8
         },
+        "145": {
+            "nombre_articulo": "MUZZA BARRA PALADINI",
+            "precio": 10109.634699999999,
+            "modificado": true,
+            "factor": "6",
+            "unidad_kilo": "K",
+            "peso_promedio": 4.0
+        },
         "157": {
             "nombre_articulo": "VIENA X 6 FELA",
-            "precio": 1343.2331,
-            "modificado": false,
+            "precio": 1371.3172,
+            "modificado": true,
             "factor": "24",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -1075,16 +1083,16 @@
         },
         "503": {
             "nombre_articulo": "PATE PALADINI",
-            "precio": 943.0014,
-            "modificado": false,
+            "precio": 1081.9094,
+            "modificado": true,
             "factor": "24",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
         },
         "504": {
             "nombre_articulo": "PICADILLO PALADINI",
-            "precio": 943.0014,
-            "modificado": false,
+            "precio": 1081.9094,
+            "modificado": true,
             "factor": "24",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -1351,143 +1359,135 @@
     "Quesada": {
         "59": {
             "nombre_articulo": "BARRA QUESADA",
-            "precio": 10015.012700000001,
-            "modificado": false,
+            "precio": 10004.7035,
+            "modificado": true,
             "factor": "4",
             "unidad_kilo": "K",
             "peso_promedio": 5.0
         },
         "60": {
             "nombre_articulo": "CREMOSO QUESADA",
-            "precio": 7714.96,
-            "modificado": false,
+            "precio": 7941.8834,
+            "modificado": true,
             "factor": "4",
             "unidad_kilo": "K",
             "peso_promedio": 5.5
         },
         "61": {
             "nombre_articulo": "CRIOLLO QUESADA",
-            "precio": 12474.9306,
-            "modificado": false,
+            "precio": 12975.1567,
+            "modificado": true,
             "factor": "2",
             "unidad_kilo": "K",
             "peso_promedio": 6.0
         },
         "62": {
             "nombre_articulo": "FONTINA QUESADA",
-            "precio": 13042.2028,
-            "modificado": false,
+            "precio": 13563.0715,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 8.7
         },
         "63": {
             "nombre_articulo": "GOUDA QUESADA",
-            "precio": 10778.2686,
-            "modificado": false,
+            "precio": 11211.4486,
+            "modificado": true,
             "factor": "2",
             "unidad_kilo": "K",
             "peso_promedio": 3.0
         },
         "64": {
             "nombre_articulo": "MANTECA X100GR CLUCELAT",
-            "precio": 1138.1623,
-            "modificado": false,
+            "precio": 1184.0697,
+            "modificado": true,
             "factor": "60",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
         },
         "65": {
             "nombre_articulo": "MANTECA X200GR CLUCELAT",
-            "precio": 2276.3367,
-            "modificado": false,
+            "precio": 2368.1273,
+            "modificado": true,
             "factor": "30",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
         },
         "66": {
             "nombre_articulo": "MUZZA CILINDRO QUESADA",
-            "precio": 8137.8429,
-            "modificado": false,
+            "precio": 8462.74,
+            "modificado": true,
             "factor": "3",
             "unidad_kilo": "K",
             "peso_promedio": 5.5
         },
         "67": {
             "nombre_articulo": "PATEGRAS QUESADA",
-            "precio": 12474.9306,
-            "modificado": false,
+            "precio": 12975.1567,
+            "modificado": true,
             "factor": "2",
             "unidad_kilo": "K",
             "peso_promedio": 4.5
         },
         "68": {
             "nombre_articulo": "POR SALUT QUESADA",
-            "precio": 8689.6392,
-            "modificado": false,
+            "precio": 9035.166799999999,
+            "modificado": true,
             "factor": "8",
             "unidad_kilo": "K",
             "peso_promedio": 2.2
         },
         "69": {
             "nombre_articulo": "POR SALUT S/S QUESADA",
-            "precio": 9030.0122,
-            "modificado": false,
+            "precio": 9391.0036,
+            "modificado": true,
             "factor": "8",
             "unidad_kilo": "K",
             "peso_promedio": 2.2
         },
-        "70": {
-            "nombre_articulo": "QUESO AZUL EMPERADOR",
-            "precio": 0.0,
-            "modificado": false,
-            "factor": "8",
-            "unidad_kilo": "K",
-            "peso_promedio": 0.6
-        },
         "75": {
             "nombre_articulo": "REGGIANO QUESADA",
-            "precio": 16079.7263,
-            "modificado": false,
+            "precio": 16729.4963,
+            "modificado": true,
             "factor": "2",
             "unidad_kilo": "K",
             "peso_promedio": 6.4
         },
         "76": {
             "nombre_articulo": "ROMANITO QUESADA",
-            "precio": 15027.679699999999,
-            "modificado": false,
+            "precio": 15625.891599999999,
+            "modificado": true,
             "factor": "3",
             "unidad_kilo": "K",
             "peso_promedio": 5.0
         },
         "77": {
             "nombre_articulo": "SARDO QUESADA",
-            "precio": 14475.8713,
-            "modificado": false,
+            "precio": 15058.6194,
+            "modificado": true,
             "factor": "3",
             "unidad_kilo": "K",
             "peso_promedio": 4.0
         },
         "78": {
             "nombre_articulo": "CREMA QUESADA",
-            "precio": 7596.355799999999,
-            "modificado": false,
+            "precio": 7900.622399999999,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 9.6
         },
         "79": {
             "nombre_articulo": "PARMESANO QUESADA MINI",
-            "precio": 17018.3112,
-            "modificado": false,
+            "precio": 17699.033,
+            "modificado": true,
             "factor": "2",
             "unidad_kilo": "K",
             "peso_promedio": 7.5
         },
         "117": {
             "nombre_articulo": "GOUDA SABORIZADO QUESADA",
-            "precio": 13357.432,
+            "precio": 13893.4015,
             "modificado": true,
             "factor": "3",
             "unidad_kilo": "K",
@@ -1495,16 +1495,16 @@
         },
         "133": {
             "nombre_articulo": "MUZZA BARRA QUESADA",
-            "precio": 10015.012700000001,
-            "modificado": false,
+            "precio": 10314.124699999998,
+            "modificado": true,
             "factor": "4",
             "unidad_kilo": "K",
             "peso_promedio": 4.7
         },
         "146": {
             "nombre_articulo": "CREMOSO 1/2 QUESADA",
-            "precio": 7838.7309,
-            "modificado": false,
+            "precio": 8075.9514,
+            "modificado": true,
             "factor": "8",
             "unidad_kilo": "K",
             "peso_promedio": 2.5
@@ -1512,106 +1512,88 @@
         "147": {
             "nombre_articulo": "QUESO AZUL 1/2 EMPERADOR",
             "precio": 14465.792000000001,
-            "modificado": false,
+            "modificado": true,
             "factor": "8",
             "unidad_kilo": "K",
             "peso_promedio": 1.5
         },
         "154": {
             "nombre_articulo": "MANTECA X 2.5 KG CLUCELAT",
-            "precio": 28454.0817,
-            "modificado": false,
+            "precio": 32175.5698,
+            "modificado": true,
             "factor": "8",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
         },
         "314": {
             "nombre_articulo": "REGIANO MITADES",
-            "precio": 16322.1014,
-            "modificado": false,
+            "precio": 16977.0502,
+            "modificado": true,
             "factor": "4",
             "unidad_kilo": "K",
             "peso_promedio": 4.0
         },
         "315": {
             "nombre_articulo": "PARMESANO MITAD",
-            "precio": 17570.1075,
-            "modificado": false,
+            "precio": 18276.6144,
+            "modificado": true,
             "factor": "2",
             "unidad_kilo": "K",
             "peso_promedio": 6.0
         },
-        "362": {
-            "nombre_articulo": "SALSA CHEDDAR SACHET",
-            "precio": 5002.3457,
-            "modificado": false,
-            "factor": "4",
-            "unidad_kilo": "K",
-            "peso_promedio": 4.9
-        },
         "383": {
             "nombre_articulo": "SABORIZADO QUESADA X 700",
-            "precio": 13238.174399999998,
-            "modificado": false,
+            "precio": 13769.352299999999,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.3
         },
         "435": {
             "nombre_articulo": "PROVOLETA QUESADA",
-            "precio": 15027.679699999999,
-            "modificado": false,
+            "precio": 15625.891599999999,
+            "modificado": true,
             "factor": "3",
             "unidad_kilo": "K",
             "peso_promedio": 5.0
         },
         "436": {
             "nombre_articulo": "RICOTTA QUESADA",
-            "precio": 3805.9098,
-            "modificado": false,
+            "precio": 3960.6204,
+            "modificado": true,
             "factor": "4",
             "unidad_kilo": "K",
             "peso_promedio": 4.2
         },
         "447": {
             "nombre_articulo": "CREMA X 5 QUESADA",
-            "precio": 7910.9316,
-            "modificado": false,
-            "factor": "1",
-            "unidad_kilo": "K",
-            "peso_promedio": 4.5
-        }
-    },
-    "Aliger": {
-        "71": {
-            "nombre_articulo": "SARDO ALIGER",
-            "precio": 9468.7582,
-            "modificado": false,
-            "factor": "1",
-            "unidad_kilo": "K",
-            "peso_promedio": 3.9
-        },
-        "72": {
-            "nombre_articulo": "PATEGRAS ALIGER",
-            "precio": 13071.073400000001,
-            "modificado": false,
-            "factor": "1",
-            "unidad_kilo": "K",
-            "peso_promedio": 4.8
-        },
-        "74": {
-            "nombre_articulo": "BARRA ALIGER",
-            "precio": 8847.6047,
-            "modificado": false,
+            "precio": 8230.6741,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 4.5
         }
     },
     "Sin Grupo": {
+        "70": {
+            "nombre_articulo": "",
+            "precio": 0.0,
+            "modificado": false,
+            "factor": 1,
+            "unidad_kilo": "U",
+            "peso_promedio": 0.0
+        },
         "73": {
             "nombre_articulo": "",
             "precio": 0.0,
+            "modificado": false,
+            "factor": 1,
+            "unidad_kilo": "U",
+            "peso_promedio": 0.0
+        },
+        "80": {
+            "nombre_articulo": "",
+            "precio": 8086.429999999999,
             "modificado": false,
             "factor": 1,
             "unidad_kilo": "U",
@@ -1740,14 +1722,6 @@
         "140": {
             "nombre_articulo": "",
             "precio": 4999.5022,
-            "modificado": false,
-            "factor": 1,
-            "unidad_kilo": "U",
-            "peso_promedio": 0.0
-        },
-        "145": {
-            "nombre_articulo": "",
-            "precio": 6544.3455,
             "modificado": false,
             "factor": 1,
             "unidad_kilo": "U",
@@ -2012,6 +1986,14 @@
         "207": {
             "nombre_articulo": "",
             "precio": 1956.8725,
+            "modificado": false,
+            "factor": 1,
+            "unidad_kilo": "U",
+            "peso_promedio": 0.0
+        },
+        "210": {
+            "nombre_articulo": "",
+            "precio": 9821.2312,
             "modificado": false,
             "factor": 1,
             "unidad_kilo": "U",
@@ -2681,6 +2663,14 @@
             "unidad_kilo": "U",
             "peso_promedio": 0.0
         },
+        "332": {
+            "nombre_articulo": "",
+            "precio": 13239.0819,
+            "modificado": false,
+            "factor": 1,
+            "unidad_kilo": "U",
+            "peso_promedio": 0.0
+        },
         "333": {
             "nombre_articulo": "",
             "precio": 10576.731,
@@ -2820,6 +2810,14 @@
         "361": {
             "nombre_articulo": "",
             "precio": 3185.2766,
+            "modificado": false,
+            "factor": 1,
+            "unidad_kilo": "U",
+            "peso_promedio": 0.0
+        },
+        "362": {
+            "nombre_articulo": "",
+            "precio": 5002.3457,
             "modificado": false,
             "factor": 1,
             "unidad_kilo": "U",
@@ -2969,14 +2967,6 @@
             "unidad_kilo": "U",
             "peso_promedio": 0.0
         },
-        "404": {
-            "nombre_articulo": "",
-            "precio": 853.9938,
-            "modificado": false,
-            "factor": 1,
-            "unidad_kilo": "U",
-            "peso_promedio": 0.0
-        },
         "405": {
             "nombre_articulo": "",
             "precio": 1145.9547,
@@ -3100,6 +3090,14 @@
         "433": {
             "nombre_articulo": "",
             "precio": 10338.966,
+            "modificado": false,
+            "factor": 1,
+            "unidad_kilo": "U",
+            "peso_promedio": 0.0
+        },
+        "441": {
+            "nombre_articulo": "",
+            "precio": 10562.586099999999,
             "modificado": false,
             "factor": 1,
             "unidad_kilo": "U",
@@ -3865,14 +3863,6 @@
             "unidad_kilo": "U",
             "peso_promedio": 0.0
         },
-        "615": {
-            "nombre_articulo": "",
-            "precio": 15758.1204,
-            "modificado": false,
-            "factor": 1,
-            "unidad_kilo": "U",
-            "peso_promedio": 0.0
-        },
         "617": {
             "nombre_articulo": "",
             "precio": 43314.1159,
@@ -3928,6 +3918,32 @@
             "factor": 1,
             "unidad_kilo": "U",
             "peso_promedio": 0.0
+        }
+    },
+    "Aliger": {
+        "71": {
+            "nombre_articulo": "SARDO ALIGER",
+            "precio": 10241.403699999999,
+            "modificado": true,
+            "factor": "1",
+            "unidad_kilo": "K",
+            "peso_promedio": 3.9
+        },
+        "72": {
+            "nombre_articulo": "PATEGRAS ALIGER",
+            "precio": 13071.073400000001,
+            "modificado": false,
+            "factor": "1",
+            "unidad_kilo": "K",
+            "peso_promedio": 4.8
+        },
+        "74": {
+            "nombre_articulo": "BARRA ALIGER",
+            "precio": 8847.6047,
+            "modificado": false,
+            "factor": "1",
+            "unidad_kilo": "K",
+            "peso_promedio": 4.5
         }
     },
     "San Cayetano": {
@@ -4380,6 +4396,14 @@
             "factor": "1",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
+        },
+        "615": {
+            "nombre_articulo": "SAVORA X 2900CC",
+            "precio": 15526.236,
+            "modificado": true,
+            "factor": "3",
+            "unidad_kilo": "U",
+            "peso_promedio": 0.0
         }
     },
     "Lo tauro": {
@@ -4471,7 +4495,7 @@
     "La Juanita": {
         "144": {
             "nombre_articulo": "CREMOSO LA JUANITA",
-            "precio": 6726.5957,
+            "precio": 7516.411099999999,
             "modificado": true,
             "factor": "4",
             "unidad_kilo": "K",
@@ -4776,22 +4800,6 @@
             "factor": "4",
             "unidad_kilo": "K",
             "peso_promedio": 4.5
-        },
-        "332": {
-            "nombre_articulo": "SARDO ESTACIONADO ABUELO",
-            "precio": 13239.0819,
-            "modificado": false,
-            "factor": "1",
-            "unidad_kilo": "K",
-            "peso_promedio": 3.0
-        },
-        "441": {
-            "nombre_articulo": "SARDO FRESCO ABUELO",
-            "precio": 10562.586099999999,
-            "modificado": false,
-            "factor": "1",
-            "unidad_kilo": "K",
-            "peso_promedio": 3.0
         }
     },
     "Don Alejandro Luoni": {
@@ -4936,7 +4944,7 @@
         "434": {
             "nombre_articulo": "VINAGRE X 5 LTS",
             "precio": 3687.7653999999998,
-            "modificado": true,
+            "modificado": false,
             "factor": "4",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -4960,7 +4968,7 @@
         "553": {
             "nombre_articulo": "ACEITE GIRASOL X 4.5 LTS",
             "precio": 13400.1813,
-            "modificado": true,
+            "modificado": false,
             "factor": "4",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -5056,7 +5064,7 @@
         "569": {
             "nombre_articulo": "BARRA TYBO EL DESTINO",
             "precio": 8819.327,
-            "modificado": true,
+            "modificado": false,
             "factor": "4",
             "unidad_kilo": "K",
             "peso_promedio": 4.0
