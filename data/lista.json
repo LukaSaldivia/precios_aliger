@@ -1,5 +1,5 @@
 {
-    "FECHA": "15-12-2026",
+    "FECHA": "17-12-2026",
     "Peipo": {
         "1": {
             "nombre_articulo": "PAPA COMUN X 450",
@@ -768,7 +768,7 @@
         "39": {
             "nombre_articulo": "DULCE DE MEMBRILLO",
             "precio": 14439.5955,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "U",
             "peso_promedio": 50.0
@@ -776,7 +776,7 @@
         "40": {
             "nombre_articulo": "DULCE DE BATATA",
             "precio": 12117.3272,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "U",
             "peso_promedio": 50.0
@@ -784,7 +784,7 @@
         "41": {
             "nombre_articulo": "DULCE DE BATATA C/CHOC",
             "precio": 12117.3272,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "U",
             "peso_promedio": 500.0
@@ -808,7 +808,7 @@
         "294": {
             "nombre_articulo": "BATATA LATA VLLA.",
             "precio": 16155.3271,
-            "modificado": true,
+            "modificado": false,
             "factor": "4",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -816,7 +816,7 @@
         "295": {
             "nombre_articulo": "BATATA LATA C/CHOC.",
             "precio": 16155.3271,
-            "modificado": true,
+            "modificado": false,
             "factor": "4",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -824,7 +824,7 @@
         "296": {
             "nombre_articulo": "MEMBRILLO LATA",
             "precio": 19218.175900000002,
-            "modificado": true,
+            "modificado": false,
             "factor": "4",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -832,7 +832,7 @@
         "309": {
             "nombre_articulo": "BATATA C/GUINDAS",
             "precio": 27268.6568,
-            "modificado": true,
+            "modificado": false,
             "factor": "4",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -888,7 +888,7 @@
         "500": {
             "nombre_articulo": "BATATA CON CHOC.X 500",
             "precio": 1916.9909,
-            "modificado": true,
+            "modificado": false,
             "factor": "12",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -904,7 +904,7 @@
         "514": {
             "nombre_articulo": "MANTECOL C/ALM.X 3.4 KG",
             "precio": 71132.7903,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -936,7 +936,7 @@
         "563": {
             "nombre_articulo": "MEMBRILLO X 500 ESNAOLA",
             "precio": 2287.0694,
-            "modificado": true,
+            "modificado": false,
             "factor": "12",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -1197,16 +1197,16 @@
         },
         "499": {
             "nombre_articulo": "BASTON COLORADO LARGO",
-            "precio": 13887.7508,
-            "modificado": false,
+            "precio": 14704.6702,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.1
         },
         "556": {
             "nombre_articulo": "MILANCITO ANGELANI",
-            "precio": 14121.3413,
-            "modificado": false,
+            "precio": 14827.4126,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.4
@@ -1221,24 +1221,24 @@
         },
         "558": {
             "nombre_articulo": "BASTON PURO CERDO ANGELANI",
-            "precio": 14450.074099999998,
-            "modificado": false,
+            "precio": 15300.087,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 0.8
         },
         "559": {
             "nombre_articulo": "MILAN ANGELANI",
-            "precio": 13375.461,
-            "modificado": false,
+            "precio": 14162.263500000001,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.9
         },
         "560": {
             "nombre_articulo": "MILAN 1/2 AL VACIO ANGELANI",
-            "precio": 13888.1017,
-            "modificado": false,
+            "precio": 14705.0453,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.2
@@ -1269,24 +1269,24 @@
         },
         "580": {
             "nombre_articulo": "LONGA.PURO CERDO ANGELANI",
-            "precio": 17525.0592,
-            "modificado": false,
+            "precio": 18401.317,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 0.6
         },
         "581": {
             "nombre_articulo": "LONGA NAPOLITANA ANGELANI",
-            "precio": 13887.315200000001,
-            "modificado": false,
+            "precio": 14704.2104,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.0
         },
         "588": {
             "nombre_articulo": "MORCILLON ANGELANI",
-            "precio": 6902.2998,
-            "modificado": false,
+            "precio": 7308.3153,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 2.2
@@ -1309,48 +1309,48 @@
         },
         "604": {
             "nombre_articulo": "PANCETA AHUMADA ANGELANI",
-            "precio": 22750.9403,
-            "modificado": false,
+            "precio": 23888.4855,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 2.5
         },
         "605": {
             "nombre_articulo": "PANCETA SALADA ANGELANI",
-            "precio": 21203.289800000002,
-            "modificado": false,
+            "precio": 22263.4555,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.2
         },
         "610": {
             "nombre_articulo": "BASTON GRUESO ANGELANI",
-            "precio": 14003.680900000001,
-            "modificado": false,
+            "precio": 14703.871599999999,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.4
         },
         "612": {
             "nombre_articulo": "MORCILA RUEDA ANGELANI",
-            "precio": 8449.0186,
-            "modificado": false,
+            "precio": 8871.4659,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 3.2
         },
         "630": {
             "nombre_articulo": "PERNIL PLATEADO ANGELANI",
-            "precio": 10136.7629,
-            "modificado": false,
+            "precio": 10643.5956,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 4.0
         },
         "631": {
             "nombre_articulo": "BONDIOLA ANGELANI",
-            "precio": 23758.4226,
-            "modificado": false,
+            "precio": 24946.3401,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.4
@@ -4119,8 +4119,8 @@
         },
         "627": {
             "nombre_articulo": "BALDE NEGRA 0",
-            "precio": 36433.6808,
-            "modificado": false,
+            "precio": 38277.0674,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
