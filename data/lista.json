@@ -1,5 +1,5 @@
 {
-    "FECHA": "23-12-2026",
+    "FECHA": "30-12-2026",
     "Peipo": {
         "1": {
             "nombre_articulo": "PAPA COMUN X 450",
@@ -92,7 +92,7 @@
         "156": {
             "nombre_articulo": "PAPAS PEIPO JAMON SERRANO X 300",
             "precio": 6884.936299999999,
-            "modificado": true,
+            "modificado": false,
             "factor": "12",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -729,6 +729,14 @@
             "unidad_kilo": "U",
             "peso_promedio": 0.0
         },
+        "329": {
+            "nombre_articulo": "CHEDDAR FETAS X 192 UNID",
+            "precio": 37572.000400000004,
+            "modificado": true,
+            "factor": "4",
+            "unidad_kilo": "U",
+            "peso_promedio": 400.0
+        },
         "385": {
             "nombre_articulo": "MORTADELA PICCOLA CALCHAQUI",
             "precio": 2328.403,
@@ -1198,7 +1206,7 @@
         "499": {
             "nombre_articulo": "BASTON COLORADO LARGO",
             "precio": 14704.6702,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.1
@@ -1214,7 +1222,7 @@
         "557": {
             "nombre_articulo": "MORTA BOLONIA ANGELANI",
             "precio": 7808.8076,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 2.2
@@ -1222,7 +1230,7 @@
         "558": {
             "nombre_articulo": "BASTON PURO CERDO ANGELANI",
             "precio": 15300.087,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 0.8
@@ -1230,7 +1238,7 @@
         "559": {
             "nombre_articulo": "MILAN ANGELANI",
             "precio": 14162.263500000001,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.9
@@ -1238,7 +1246,7 @@
         "560": {
             "nombre_articulo": "MILAN 1/2 AL VACIO ANGELANI",
             "precio": 14705.0453,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.2
@@ -1246,7 +1254,7 @@
         "561": {
             "nombre_articulo": "SALAME ESPAÑOL ANGELANI",
             "precio": 14044.228,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.2
@@ -1254,7 +1262,7 @@
         "566": {
             "nombre_articulo": "SALAMIN ANGELANI PIC.FINO",
             "precio": 14581.7584,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 2.0
@@ -1262,7 +1270,7 @@
         "577": {
             "nombre_articulo": "QUESO DE CERDO ANGELANI",
             "precio": 6344.259899999999,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 2.4
@@ -1270,7 +1278,7 @@
         "580": {
             "nombre_articulo": "LONGA.PURO CERDO ANGELANI",
             "precio": 18401.317,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 0.6
@@ -1278,7 +1286,7 @@
         "581": {
             "nombre_articulo": "LONGA NAPOLITANA ANGELANI",
             "precio": 14704.2104,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.0
@@ -1286,7 +1294,7 @@
         "588": {
             "nombre_articulo": "MORCILLON ANGELANI",
             "precio": 7308.3153,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 2.2
@@ -1302,7 +1310,7 @@
         "602": {
             "nombre_articulo": "SALAMIN ANGELANI PIC.GRUESO",
             "precio": 14581.7584,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 2.0
@@ -1310,7 +1318,7 @@
         "604": {
             "nombre_articulo": "PANCETA AHUMADA ANGELANI",
             "precio": 23888.4855,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 2.5
@@ -1318,7 +1326,7 @@
         "605": {
             "nombre_articulo": "PANCETA SALADA ANGELANI",
             "precio": 22263.4555,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.2
@@ -1326,7 +1334,7 @@
         "610": {
             "nombre_articulo": "BASTON GRUESO ANGELANI",
             "precio": 14703.871599999999,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.4
@@ -1334,7 +1342,7 @@
         "612": {
             "nombre_articulo": "MORCILA RUEDA ANGELANI",
             "precio": 8871.4659,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 3.2
@@ -1342,7 +1350,7 @@
         "630": {
             "nombre_articulo": "PERNIL PLATEADO ANGELANI",
             "precio": 10643.5956,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 4.0
@@ -1350,7 +1358,7 @@
         "631": {
             "nombre_articulo": "BONDIOLA ANGELANI",
             "precio": 24946.3401,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 1.4
@@ -1360,7 +1368,7 @@
         "59": {
             "nombre_articulo": "BARRA QUESADA",
             "precio": 10004.7035,
-            "modificado": true,
+            "modificado": false,
             "factor": "4",
             "unidad_kilo": "K",
             "peso_promedio": 4.9
@@ -1512,7 +1520,7 @@
         "147": {
             "nombre_articulo": "QUESO AZUL 1/2 EMPERADOR",
             "precio": 14465.792000000001,
-            "modificado": false,
+            "modificado": true,
             "factor": "8",
             "unidad_kilo": "K",
             "peso_promedio": 1.5
@@ -1541,6 +1549,14 @@
             "unidad_kilo": "K",
             "peso_promedio": 6.0
         },
+        "362": {
+            "nombre_articulo": "SALSA CHEDDAR SACHET",
+            "precio": 5222.7109,
+            "modificado": true,
+            "factor": "3",
+            "unidad_kilo": "K",
+            "peso_promedio": 4.9
+        },
         "383": {
             "nombre_articulo": "SABORIZADO QUESADA X 700",
             "precio": 13769.352299999999,
@@ -1551,8 +1567,8 @@
         },
         "435": {
             "nombre_articulo": "PROVOLETA QUESADA",
-            "precio": 15625.891599999999,
-            "modificado": false,
+            "precio": 15696.2894,
+            "modificado": true,
             "factor": "3",
             "unidad_kilo": "K",
             "peso_promedio": 5.0
@@ -2639,14 +2655,6 @@
             "unidad_kilo": "U",
             "peso_promedio": 0.0
         },
-        "329": {
-            "nombre_articulo": "",
-            "precio": 1566.7200999999998,
-            "modificado": false,
-            "factor": 1,
-            "unidad_kilo": "U",
-            "peso_promedio": 0.0
-        },
         "330": {
             "nombre_articulo": "",
             "precio": 1785.0403999999999,
@@ -2810,14 +2818,6 @@
         "361": {
             "nombre_articulo": "",
             "precio": 3185.2766,
-            "modificado": false,
-            "factor": 1,
-            "unidad_kilo": "U",
-            "peso_promedio": 0.0
-        },
-        "362": {
-            "nombre_articulo": "",
-            "precio": 5002.3457,
             "modificado": false,
             "factor": 1,
             "unidad_kilo": "U",
@@ -3944,6 +3944,14 @@
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 4.5
+        },
+        "650": {
+            "nombre_articulo": "- PEDIDO INCOMPLETO -",
+            "precio": 2.4442,
+            "modificado": true,
+            "factor": "1",
+            "unidad_kilo": "K",
+            "peso_promedio": 0.5
         }
     },
     "San Cayetano": {
@@ -4120,7 +4128,7 @@
         "627": {
             "nombre_articulo": "BALDE NEGRA 0",
             "precio": 38277.0674,
-            "modificado": true,
+            "modificado": false,
             "factor": "1",
             "unidad_kilo": "U",
             "peso_promedio": 0.0
@@ -4281,8 +4289,8 @@
         },
         "129": {
             "nombre_articulo": "QUESO AZUL ALLOA",
-            "precio": 13942.708999999999,
-            "modificado": false,
+            "precio": 14793.3027,
+            "modificado": true,
             "factor": "4",
             "unidad_kilo": "K",
             "peso_promedio": 3.0
@@ -4823,16 +4831,16 @@
     "Don Luis": {
         "335": {
             "nombre_articulo": "PECHERA DON LUIS",
-            "precio": 14765.787299999998,
-            "modificado": false,
+            "precio": 16268.679900000001,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 500.0
         },
         "336": {
             "nombre_articulo": "LONGA CALABRESA DON LUIS",
-            "precio": 14765.787299999998,
-            "modificado": false,
+            "precio": 16268.679900000001,
+            "modificado": true,
             "factor": "1",
             "unidad_kilo": "K",
             "peso_promedio": 500.0
@@ -4891,8 +4899,8 @@
         },
         "629": {
             "nombre_articulo": "QUESO AZUL LA QUESERA",
-            "precio": 16076.0842,
-            "modificado": false,
+            "precio": 16808.2915,
+            "modificado": true,
             "factor": "4",
             "unidad_kilo": "K",
             "peso_promedio": 2.0
